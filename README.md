@@ -52,5 +52,15 @@ Use made-up customer data only.
 
 ## Screenshots
 
-Add screenshots of an order, a booking, a double booking and a complaint here.
+![booking](screenshots/booking.png)
+
+![complaint](screenshots/complaint.png)
+
+![double-booking](screenshots/double-booking.png)
+
+![menu](screenshots/menu.png)
+
+![order](screenshots/order.png)
+
+
 
