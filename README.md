@@ -65,4 +65,4 @@ Use made-up customer data only.
 
 ## Demo video
 
-[Watch the demo](https://drive.google.com/file/d/1mNyKKXZHD3Bw1ze33g4KNn8K1njyL_Ht/view?usp=drivesdk)
+[Watch the demo](https://drive.google.com/file/d/1mNyKKXZHD3Bwlze33g4KNn8K1njyL_Ht/view?usp=drivesdk)
